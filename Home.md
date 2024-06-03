@@ -1,1 +1,1 @@
-Welcome to the schedule wiki!
+Schedule project 피드백 기반으로 리펙토링 진행 사항
