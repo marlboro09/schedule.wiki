@@ -11,4 +11,4 @@ Schedule project 피드백 기반으로 리펙토링 진행 사항
 - [X] !문법을 잘 사용하십니다. 코드상에서는 전혀 문제가 없지만 가독성 측면으로 봤을때는 휴먼 에러를 아주 많이 발생시키는 요인입니다. 어쩔수없이 !문법을 사용한다고 하면 Boolean notEqualByUser() 와 같이 Boolean 함수를 만들어서 사용해주세요. Entity에 method로 사용해도 되고 Service Layer function으로 만들어도 됩니다.<br/><br/>
 
 
-- [ ] CommentServcie에서 CommentRepository, ScheduleRepository를 모두 사용하셨습니다. 서비스 레이어는 모든 비즈니스 로직을 가지고 있기때문에 Repository를 바로 사용하는것이 아닌 Servcie를 통해서 사용해주세요 그래야 Entity에 관한 룰이 지켜집니다. 
+- [X] CommentServcie에서 CommentRepository, ScheduleRepository를 모두 사용하셨습니다. 서비스 레이어는 모든 비즈니스 로직을 가지고 있기때문에 Repository를 바로 사용하는것이 아닌 Servcie를 통해서 사용해주세요 그래야 Entity에 관한 룰이 지켜집니다. 
