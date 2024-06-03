@@ -1,1 +1,0 @@
-# [Home](https://github.com/marlboro09/schedule)
